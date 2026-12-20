@@ -1,32 +1,43 @@
-<h1 align="center">Hi 👋, I'm Luiz Filipe S Mariz</h1>
-<h3 align="center">A lover of programming and challenges. A Fullstack Developer who turns dreams into code</h3>
+<div align="center">
 
-- 🔭 I’m currently working on [Stone Co](https://www.stone.com.br/)
+# Olá, eu sou Luiz Filipe S. Mariz 👋
 
-- 🌱 I’m currently learning **Architecture**
+### Desenvolvedor full stack | apaixonado por programação e desafios
 
-- 👨‍💻 All of my projects are available at [https://github.com/lfsmariz](https://github.com/lfsmariz)
+<a href="https://www.techtatu.com/"><img src="https://img.shields.io/badge/Blog-TechTatu-176B68?style=flat-square&logo=rss&logoColor=white" alt="Visite o blog TechTatu"></a>
+<a href="mailto:lfsmariz@gmail.com"><img src="https://img.shields.io/badge/Contato-email-303846?style=flat-square&logo=gmail&logoColor=white" alt="Envie um e-mail"></a>
 
-- 📝 I regularly write articles on [my personal blog](https://myblog.techtatu.com/)
+</div>
 
-- 💬 Ask me about **Golang, Java, Springboot, Flutter, Javascript, Python, Algorithm and Data Structures**
+---
 
-- 📫 How to reach me **lfsmariz@gmail.com**
+## Sobre mim
 
-- 📄 Know about my experiences [https://github.com/mustang-roy/mustang-roy/blob/main/resume_Luiz_Filipe_S_Mariz.pdf](https://github.com/mustang-roy/mustang-roy/blob/main/resume_Luiz_Filipe_S_Mariz.pdf)
+Gosto de transformar ideias em código e de resolver problemas com tecnologia. No momento, estou aprendendo mais sobre **arquitetura de software**.
 
-- ⚡ Fun fact **Pringles with ice cream - VERY TASTY**
+- ✍️ Escrevo no [TechTatu](https://www.techtatu.com/)
+- 💬 Podemos conversar sobre Go, Java, Spring Boot, Flutter, JavaScript, Python, algoritmos e estruturas de dados
+- 📄 [Veja meu currículo](./resume_Luiz_Filipe_S_Mariz.pdf)
+- 🍦 Curiosidade: Pringles com sorvete — muito bom!
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/luizfilipesmariz" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="luizfilipesmariz" height="30" width="40" /></a>
-<a href="https://instagram.com/_luizmariz" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="_luizmariz" height="30" width="40" /></a>
-<a href="https://medium.com/@lfsmariz" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/medium.svg" alt="@lfsmariz" height="30" width="40" /></a>
-</p>
+## Tecnologias
 
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=lfsmariz&show_icons=true&locale=en&layout=compact" alt="lfsmariz" />
+**Linguagens**
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=lfsmariz&show_icons=true&locale=en" alt="lfsmariz" /></p>
+**Frameworks e ferramentas**
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-original.svg" alt="django" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://materializecss.com/" target="_blank"> <img src="https://raw.githubusercontent.com/prplx/svg-logos/5585531d45d294869c4eaab4d7cf2e9c167710a9/svg/materialize.svg" alt="materialize" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/master/icons/mathworks.svg" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+## Onde me encontrar
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Luiz%20Filipe-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/luizfilipesmariz)
+[![Instagram](https://img.shields.io/badge/Instagram-@_luizmariz-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/_luizmariz)
+[![Medium](https://img.shields.io/badge/Medium-@lfsmariz-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@lfsmariz)
+[![GitHub](https://img.shields.io/badge/GitHub-lfsmariz-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/lfsmariz)
