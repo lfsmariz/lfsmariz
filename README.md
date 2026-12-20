@@ -45,4 +45,4 @@ Hoje trabalho principalmente com **Go, Java e Kotlin**. As linguagens são ferra
 
 ## Contato
 
-[LinkedIn](https://linkedin.com/in/luizfilipesmariz) · [GitHub](https://github.com/lfsmariz) · [Medium](https://medium.com/@lfsmariz) · [Instagram](https://instagram.com/_luizmariz) · [Currículo (PDF)](./resume_Luiz_Filipe_S_Mariz.pdf)
+[LinkedIn](https://linkedin.com/in/luizfilipesmariz) · [GitHub](https://github.com/lfsmariz) · [Medium](https://medium.com/@lfsmariz) · [Instagram](https://instagram.com/_luizmariz)
